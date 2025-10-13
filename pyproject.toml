@@ -8,3 +8,15 @@ dependencies = [
     "numpy>=2.3.3",
     "torch>=2.8.0",
 ]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "flake8>=7.3.0",
+    "isort>=7.0.0",
+    "pre-commit>=4.3.0",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools"
